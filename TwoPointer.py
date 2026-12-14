@@ -1,17 +1,17 @@
 arr = [1,2,3,4,5,6,7]
 l = 0
 r = len(arr) - 1
-target = 11
+target = 101
 while(l<r):
-    if(l+r == target):
+    if(arr[l]+arr[r] == target):
         print("Pair Found")
-        print(l)
-        print(r)
+        print(arr[l])
+        print(arr[r])
         break
-    elif(l+r < target):
+    elif(arr[l]+arr[r] < target):
         l = l + 1
-    elif(l+r > target):
+    elif(arr[l]+arr[r] > target):
         r = r - 1
-    else:
+else:
         print("pair not found")
 print("completed")
